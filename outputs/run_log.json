@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-01-31T04:04:55.964434",
+  "seed": 42,
+  "n_analytic": 3112,
+  "paths": {
+    "acgr": "/content/data/raw/acgr-lea-sy2018-19-long.csv",
+    "ccd": "/content/data/raw/ccd_lea_029_1819_w_0a_04082019_csv.csv",
+    "acs": "/content/data/raw/ACSDP5Y2023.DP03-Data.csv"
+  },
+  "outputs": {
+    "dataset": "/content/data/processed/final_analytic_dataset.csv",
+    "figures_dir": "/content/figures",
+    "outputs_dir": "/content/outputs"
+  }
+}
